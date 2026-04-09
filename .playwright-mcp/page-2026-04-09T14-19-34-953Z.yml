@@ -1,0 +1,53 @@
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - button "新建任务" [ref=e6]:
+      - img
+      - generic [ref=e7]: 新建任务
+    - generic [ref=e8]:
+      - generic [ref=e9]:
+        - generic [ref=e10]:
+          - generic [ref=e11]: 历史任务
+          - generic [ref=e12]: (0)
+        - generic [ref=e13]:
+          - button "筛选" [ref=e14]:
+            - button "筛选" [ref=e15]:
+              - img
+              - text: 筛选
+          - button "刷新" [disabled]:
+            - img
+            - text: 刷新
+      - img [ref=e19]
+  - main [ref=e22]:
+    - generic [ref=e23]:
+      - generic [ref=e25]: 工作台
+      - button [ref=e26]:
+        - img
+    - generic [ref=e28]:
+      - button [disabled] [ref=e29]:
+        - img [ref=e30]
+      - img [ref=e35]
+      - button [disabled] [ref=e37]:
+        - img [ref=e38]
+    - generic [ref=e42]:
+      - generic [ref=e48]:
+        - generic: 描述画面内容，拖入图片、视频、音频到此处...
+      - generic [ref=e50]:
+        - generic [ref=e51]:
+          - button "seedance2.0" [ref=e52]:
+            - button "seedance2.0" [ref=e53]:
+              - img
+              - generic [ref=e54]: seedance2.0
+              - img
+          - button "全能参考" [ref=e55]:
+            - img
+            - generic [ref=e56]: 全能参考
+            - img
+          - button "16:9比例 · 720p · 5s · 1条" [ref=e57]:
+            - img
+            - generic [ref=e58]: 16:9比例 · 720p · 5s · 1条
+          - button "输出声音" [ref=e59]:
+            - img
+            - generic [ref=e60]: 输出声音
+        - generic [ref=e61]:
+          - button [disabled]:
+            - img

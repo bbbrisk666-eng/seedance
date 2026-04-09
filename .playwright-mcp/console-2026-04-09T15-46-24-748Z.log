@@ -1,0 +1,69 @@
+[     173ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/node_modules/.vite/deps/react-dom_client.js?v=c72d880b:20102
+[     192ms] [ERROR] In HTML, %s cannot be a descendant of <%s>.
+This will cause a hydration error.%s <button> button 
+
+  ...
+    <App>
+      <div className="flex h-scr..." onMouseMove={function} onMouseUp={function} onMouseLeave={function} ...>
+        <aside className="border-r b..." style={{width:330}}>
+          <div>
+          <HistoryList tasks={[...]} loading={true} selectedId={null} onSelectTask={function onSelectTask} ...>
+            <div className="flex flex-...">
+              <div className="px-4 sm:px...">
+                <div>
+                <div className="flex items...">
+                  <DropdownMenu>
+                    <MenuRoot data-slot="dropdown-menu">
+                      <FloatingTree externalTree={{nodesRef:{...}, ...}}>
+                        <DropdownMenuTrigger asChild={true}>
+                          <MenuTrigger2 data-slot="dropdown-m..." asChild={true}>
+>                           <button
+>                             type="button"
+>                             onClick={function onClick}
+>                             onMouseDown={function onMouseDown}
+>                             onKeyDown={function}
+>                             onKeyUp={function onKeyUp}
+>                             onPointerDown={function onPointerDown}
+>                             tabIndex={0}
+>                             disabled={false}
+>                             aria-haspopup="menu"
+>                             id="base-ui-_r_4_"
+>                             data-slot="dropdown-menu-trigger"
+>                             asChild={true}
+>                             ref={function}
+>                           >
+                              <Button variant="ghost" size="sm" className="text-xs ga...">
+                                <Button2 data-slot="button" className={"group/bu..."}>
+>                                 <button
+>                                   type="button"
+>                                   onClick={function onClick}
+>                                   onMouseDown={function onMouseDown}
+>                                   onKeyDown={function}
+>                                   onKeyUp={function onKeyUp}
+>                                   onPointerDown={function onPointerDown}
+>                                   tabIndex={0}
+>                                   disabled={false}
+>                                   data-slot="button"
+>                                   ref={function}
+>                                   className={"group/button inline-flex shrink-0 items-center justify-center border ..."}
+>                                 >
+                        ...
+                  ...
+              ...
+        ...
+ @ http://localhost:3000/node_modules/.vite/deps/react-dom_client.js?v=c72d880b:2155
+[     192ms] [ERROR] <%s> cannot contain a nested %s.
+See this log for the ancestor stack trace. button <button> @ http://localhost:3000/node_modules/.vite/deps/react-dom_client.js?v=c72d880b:2162
+[     192ms] [ERROR] React does not recognize the `%s` prop on a DOM element. If you intentionally want it to appear in the DOM as a custom attribute, spell it as lowercase `%s` instead. If you accidentally passed it from a parent component, remove it from the DOM element. asChild aschild @ http://localhost:3000/node_modules/.vite/deps/react-dom_client.js?v=c72d880b:2402
+[   19232ms] [LOG] [RTE] handleEditorDrop fired {hasFiles: true, fileCount: 1, targetTag: DIV, targetContentEditable: inherit, currentTarget: DIV} @ http://localhost:3000/components/RichTextEditor.tsx:231
+[   19233ms] [LOG] [RTE] Files in drop event: [Object] @ http://localhost:3000/components/RichTextEditor.tsx:245
+[   19233ms] [LOG] [RTE] Calling processFiles with 1 files @ http://localhost:3000/components/RichTextEditor.tsx:246
+[   19235ms] [LOG] [RTE] Spans inserted, calling onMediaAdd. Editor content: 标题<span contenteditable="false" data-media-id="1775749603981-d1b8l0sry" data-media-type="image" data-media-index="1" class="inline-flex items-center gap-1 px-2 py-0.5 mx-0.5 rounded border text-xs fon @ http://localhost:3000/components/RichTextEditor.tsx:165
+[   98882ms] [LOG] [RTE] handleEditorDrop fired {hasFiles: true, fileCount: 1, targetTag: DIV, targetContentEditable: inherit, currentTarget: DIV} @ http://localhost:3000/components/RichTextEditor.tsx:231
+[   98883ms] [LOG] [RTE] Files in drop event: [Object] @ http://localhost:3000/components/RichTextEditor.tsx:245
+[   98883ms] [LOG] [RTE] Calling processFiles with 1 files @ http://localhost:3000/components/RichTextEditor.tsx:246
+[   98887ms] [LOG] [RTE] Spans inserted, calling onMediaAdd. Editor content: 标题<span contenteditable="false" data-media-id="1775749603981-d1b8l0sry" data-media-type="image" data-media-index="1" class="inline-flex items-center gap-1 px-2 py-0.5 mx-0.5 rounded border text-xs fon @ http://localhost:3000/components/RichTextEditor.tsx:165
+[   98887ms] [LOG] [RTE] handleEditorDrop fired {hasFiles: true, fileCount: 1, targetTag: DIV, targetContentEditable: inherit, currentTarget: DIV} @ http://localhost:3000/components/RichTextEditor.tsx:231
+[   98888ms] [LOG] [RTE] Files in drop event: [Object] @ http://localhost:3000/components/RichTextEditor.tsx:245
+[   98888ms] [LOG] [RTE] Calling processFiles with 1 files @ http://localhost:3000/components/RichTextEditor.tsx:246
+[   98888ms] [LOG] [RTE] Spans inserted, calling onMediaAdd. Editor content: 标题<span contenteditable="false" data-media-id="1775749603981-d1b8l0sry" data-media-type="image" data-media-index="1" class="inline-flex items-center gap-1 px-2 py-0.5 mx-0.5 rounded border text-xs fon @ http://localhost:3000/components/RichTextEditor.tsx:165

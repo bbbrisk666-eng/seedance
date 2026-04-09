@@ -1,0 +1,253 @@
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - button "新建任务" [ref=e6]:
+      - img
+      - generic [ref=e7]: 新建任务
+    - generic [ref=e8]:
+      - generic [ref=e9]:
+        - generic [ref=e10]:
+          - generic [ref=e11]: 历史任务
+          - generic [ref=e12]: (16)
+        - generic [ref=e13]:
+          - button "筛选" [ref=e14]:
+            - button "筛选" [ref=e15]:
+              - img
+              - text: 筛选
+          - button "刷新" [ref=e62]:
+            - img
+            - text: 刷新
+      - generic [ref=e17]:
+        - generic [ref=e64] [cursor=pointer]:
+          - img [ref=e67]
+          - generic [ref=e70]:
+            - heading "A cat walking in the garden" [level=4] [ref=e71]
+            - generic [ref=e72]:
+              - paragraph [ref=e73]: 15小时前
+              - generic [ref=e74]:
+                - img
+                - text: 完成
+          - button [ref=e75]:
+            - img [ref=e76]
+        - generic [ref=e80] [cursor=pointer]:
+          - img [ref=e83]
+          - generic [ref=e86]:
+            - heading "A test video of a sunset" [level=4] [ref=e87]
+            - generic [ref=e88]:
+              - paragraph [ref=e89]: 14小时前
+              - generic [ref=e90]:
+                - img
+                - text: 完成
+          - button [ref=e91]:
+            - img [ref=e92]
+        - generic [ref=e96] [cursor=pointer]:
+          - img [ref=e99]
+          - generic [ref=e102]:
+            - heading "春天来了，花开了" [level=4] [ref=e103]
+            - generic [ref=e104]:
+              - paragraph [ref=e105]: 14小时前
+              - generic [ref=e106]:
+                - img
+                - text: 完成
+          - button [ref=e107]:
+            - img [ref=e108]
+        - generic [ref=e112] [cursor=pointer]:
+          - img [ref=e115]
+          - generic [ref=e118]:
+            - heading "一只可爱小猫" [level=4] [ref=e119]
+            - generic [ref=e120]:
+              - paragraph [ref=e121]: 13小时前
+              - generic [ref=e122]:
+                - img
+                - text: 完成
+          - button [ref=e123]:
+            - img [ref=e124]
+        - generic [ref=e128] [cursor=pointer]:
+          - img [ref=e131]
+          - generic [ref=e134]:
+            - heading "可爱小猫" [level=4] [ref=e135]
+            - generic [ref=e136]:
+              - paragraph [ref=e137]: 13小时前
+              - generic [ref=e138]:
+                - img
+                - text: 完成
+          - button [ref=e139]:
+            - img [ref=e140]
+        - generic [ref=e144] [cursor=pointer]:
+          - img [ref=e147]
+          - generic [ref=e150]:
+            - heading "可爱小猫" [level=4] [ref=e151]
+            - generic [ref=e152]:
+              - paragraph [ref=e153]: 13小时前
+              - generic [ref=e154]:
+                - img
+                - text: 完成
+          - button [ref=e155]:
+            - img [ref=e156]
+        - generic [ref=e160] [cursor=pointer]:
+          - img [ref=e163]
+          - generic [ref=e166]:
+            - heading "测试批量生成" [level=4] [ref=e167]
+            - generic [ref=e168]:
+              - paragraph [ref=e169]: 13小时前
+              - generic [ref=e170]:
+                - img
+                - text: 完成
+          - button [ref=e171]:
+            - img [ref=e172]
+        - generic [ref=e175]:
+          - generic [ref=e178]: 批量生成 (2 条)
+          - generic [ref=e179] [cursor=pointer]:
+            - img [ref=e182]
+            - generic [ref=e185]:
+              - heading "批量测试-两条视频" [level=4] [ref=e186]
+              - generic [ref=e187]:
+                - paragraph [ref=e188]: 13小时前
+                - generic [ref=e189]:
+                  - img
+                  - text: 2条
+                - generic [ref=e190]:
+                  - img
+                  - text: 完成
+            - button [ref=e191]:
+              - img [ref=e192]
+        - generic [ref=e196] [cursor=pointer]:
+          - img [ref=e199]
+          - generic [ref=e202]:
+            - heading "批量测试-两条视频" [level=4] [ref=e203]
+            - generic [ref=e204]:
+              - paragraph [ref=e205]: 13小时前
+              - generic [ref=e206]:
+                - img
+                - text: 2条
+              - generic [ref=e207]:
+                - img
+                - text: 失败
+          - button [ref=e208]:
+            - img [ref=e209]
+        - generic [ref=e213] [cursor=pointer]:
+          - img [ref=e216]
+          - generic [ref=e219]:
+            - heading "小猫在跳舞" [level=4] [ref=e220]
+            - generic [ref=e221]:
+              - paragraph [ref=e222]: 4小时前
+              - generic [ref=e223]:
+                - img
+                - text: 完成
+          - button [ref=e224]:
+            - img [ref=e225]
+        - generic [ref=e228]:
+          - generic [ref=e231]: 批量生成 (2 条)
+          - generic [ref=e232] [cursor=pointer]:
+            - img [ref=e235]
+            - generic [ref=e238]:
+              - heading "小猫小狗在玩" [level=4] [ref=e239]
+              - generic [ref=e240]:
+                - paragraph [ref=e241]: 4小时前
+                - generic [ref=e242]:
+                  - img
+                  - text: 2条
+                - generic [ref=e243]:
+                  - img
+                  - text: 完成
+            - button [ref=e244]:
+              - img [ref=e245]
+        - generic [ref=e249] [cursor=pointer]:
+          - img [ref=e252]
+          - generic [ref=e255]:
+            - heading "小猫小狗在玩" [level=4] [ref=e256]
+            - generic [ref=e257]:
+              - paragraph [ref=e258]: 4小时前
+              - generic [ref=e259]:
+                - img
+                - text: 2条
+              - generic [ref=e260]:
+                - img
+                - text: 完成
+          - button [ref=e261]:
+            - img [ref=e262]
+        - generic [ref=e266] [cursor=pointer]:
+          - img [ref=e269]
+          - generic [ref=e272]:
+            - heading "让这个人[图片1](blob:http://localhos..." [level=4] [ref=e273]
+            - generic [ref=e274]:
+              - paragraph [ref=e275]: 12分钟前
+              - generic [ref=e276]:
+                - img
+                - text: 失败
+          - button [ref=e277]:
+            - img [ref=e278]
+        - generic [ref=e282] [cursor=pointer]:
+          - img [ref=e285]
+          - generic [ref=e288]:
+            - heading "[图片2] [图片1](blob:http://localh..." [level=4] [ref=e289]
+            - generic [ref=e290]:
+              - paragraph [ref=e291]: 5分钟前
+              - generic [ref=e292]:
+                - img
+                - text: 失败
+          - button [ref=e293]:
+            - img [ref=e294]
+        - generic [ref=e298] [cursor=pointer]:
+          - img [ref=e301]
+          - generic [ref=e304]:
+            - heading "[图片1](blob:http://localhost:30..." [level=4] [ref=e305]
+            - generic [ref=e306]:
+              - paragraph [ref=e307]: 3分钟前
+              - generic [ref=e308]:
+                - img
+                - text: 失败
+          - button [ref=e309]:
+            - img [ref=e310]
+        - generic [ref=e335] [cursor=pointer]:
+          - generic [ref=e336]:
+            - img [ref=e338]
+            - img [ref=e342]
+          - generic [ref=e344]:
+            - heading "[图片1](data:image/png;base64,iV..." [level=4] [ref=e345]
+            - generic [ref=e346]:
+              - paragraph [ref=e347]: 刚刚
+              - generic [ref=e348]:
+                - img
+                - text: 生成中
+          - button [ref=e349]:
+            - img [ref=e350]
+  - main [ref=e22]:
+    - generic [ref=e23]:
+      - generic [ref=e25]: 工作台
+      - button [ref=e26]:
+        - img
+    - generic [ref=e28]:
+      - button [disabled] [ref=e29]:
+        - img [ref=e30]
+      - generic [ref=e34]:
+        - img [ref=e353]
+        - paragraph [ref=e355]: 正在生成视频...
+      - button [disabled] [ref=e37]:
+        - img [ref=e38]
+    - generic [ref=e42]:
+      - generic [ref=e49]:
+        - generic [ref=e327]:
+          - img [ref=e328]
+          - text: "[图片1]"
+          - button [ref=e330] [cursor=pointer]:
+            - img [ref=e331]
+        - text: 测试base64
+      - generic [ref=e50]:
+        - generic [ref=e51]:
+          - button "seedance2.0" [ref=e52]:
+            - button "seedance2.0" [ref=e53]:
+              - img
+              - generic [ref=e54]: seedance2.0
+              - img
+          - button "全能参考" [ref=e55]:
+            - img
+            - generic [ref=e56]: 全能参考
+            - img
+          - button "16:9比例 · 720p · 5s · 1条" [ref=e57]:
+            - img
+            - generic [ref=e58]: 16:9比例 · 720p · 5s · 1条
+          - button "输出声音" [ref=e59]:
+            - img
+            - generic [ref=e60]: 输出声音
+        - button [ref=e333]:
+          - img

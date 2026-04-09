@@ -1,0 +1,81 @@
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - button "新建任务" [ref=e6]:
+      - img
+      - generic [ref=e7]: 新建任务
+    - generic [ref=e8]:
+      - generic [ref=e9]:
+        - generic [ref=e10]:
+          - generic [ref=e11]: 历史任务
+          - generic [ref=e12]: (3)
+        - generic [ref=e13]:
+          - button "筛选" [ref=e14]:
+            - button "筛选" [ref=e15]:
+              - img
+              - text: 筛选
+          - button "刷新" [ref=e16]:
+            - img
+            - text: 刷新
+      - generic [ref=e18]:
+        - generic [ref=e19] [cursor=pointer]:
+          - img [ref=e22]
+          - generic [ref=e24]:
+            - heading "A beautiful sunset over the oc..." [level=4] [ref=e25]
+            - generic [ref=e26]:
+              - paragraph [ref=e27]: 9小时前
+              - generic [ref=e28]:
+                - img
+                - text: 完成
+          - img [ref=e29]
+        - generic [ref=e31] [cursor=pointer]:
+          - img [ref=e34]
+          - generic [ref=e36]:
+            - heading "A cat walking in the garden" [level=4] [ref=e37]
+            - generic [ref=e38]:
+              - paragraph [ref=e39]: 8小时前
+              - generic [ref=e40]:
+                - img
+                - text: 完成
+          - img [ref=e41]
+        - generic [ref=e43] [cursor=pointer]:
+          - img [ref=e46]
+          - generic [ref=e48]:
+            - heading "A test video of a sunset" [level=4] [ref=e49]
+            - generic [ref=e50]:
+              - paragraph [ref=e51]: 8小时前
+              - generic [ref=e52]:
+                - img
+                - text: 完成
+          - img [ref=e53]
+  - main [ref=e55]:
+    - generic [ref=e56]:
+      - generic [ref=e58]: 工作台
+      - button [ref=e59]:
+        - img
+    - img [ref=e65]
+    - generic [ref=e69]:
+      - generic [ref=e71]:
+        - generic [ref=e74] [cursor=pointer]:
+          - img [ref=e75]
+          - generic [ref=e78]: 图片/视频
+        - textbox "描述你想要生成的画面内容，可上传图片、视频、音频作为参考素材" [ref=e80]
+      - generic [ref=e81]:
+        - generic [ref=e82]:
+          - button "seedance2.0" [ref=e83]:
+            - button "seedance2.0" [ref=e84]:
+              - img
+              - generic [ref=e85]: seedance2.0
+              - img
+          - button "全能参考" [ref=e86]:
+            - img
+            - generic [ref=e87]: 全能参考
+            - img
+          - button "智能比例 · 720p · 5s · 4条" [ref=e88]:
+            - img
+            - generic [ref=e89]: 智能比例 · 720p · 5s · 4条
+          - button "输出声音" [ref=e90]:
+            - img
+            - generic [ref=e91]: 输出声音
+        - generic [ref=e92]:
+          - button [disabled]:
+            - img
